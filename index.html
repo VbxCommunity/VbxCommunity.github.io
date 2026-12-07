@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
+  <title>Vbx Community — Tor</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <input type="checkbox" id="theme-toggle" class="theme-input" aria-label="Theme">
+
+  <div class="site-wrap">
+    <nav class="topbar" aria-label="Navigation">
+      <div class="topbar-inner">
+        <a href="" class="brand">Vbx Community</a>
+
+        <div class="topbar-right">
+          <div class="topbar-nav">
+            <a href="#top" data-i18n="nav_top">Початок</a>
+            <a href="#instruction" data-i18n="nav_instruction">Інструкція</a>
+            <a href="#security" data-i18n="nav_security">Безпека</a>
+            <a href="#contacts" data-i18n="nav_contacts">Контакти</a>
+          </div>
+
+          <div class="lang-wrap">
+            <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="listbox" aria-expanded="false">
+              <span id="lang-code">UK</span>
+              <span class="lang-caret" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Language" hidden>
+              <li><button type="button" class="lang-item is-active" data-lang="uk">Українська</button></li>
+              <li><button type="button" class="lang-item" data-lang="en">English</button></li>
+              <li><button type="button" class="lang-item" data-lang="ru">Русский</button></li>
+              <li><button type="button" class="lang-item" data-lang="pl">Polski</button></li>
+              <li><button type="button" class="lang-item" data-lang="de">Deutsch</button></li>
+              <li><button type="button" class="lang-item" data-lang="fr">Français</button></li>
+              <li><button type="button" class="lang-item" data-lang="es">Español</button></li>
+              <li><button type="button" class="lang-item" data-lang="it">Italiano</button></li>
+              <li><button type="button" class="lang-item" data-lang="cs">Čeština</button></li>
+              <li><button type="button" class="lang-item" data-lang="ro">Română</button></li>
+            </ul>
+          </div>
+
+          <label for="theme-toggle" class="theme-btn" title="Theme">
+            <span class="icon-sun" aria-hidden="true">&#9728;</span>
+            <span class="icon-moon" aria-hidden="true">&#9790;</span>
+          </label>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-outer">
+      <div class="page">
+        <header>
+          <p class="muted" data-i18n="hero_eyebrow">Анонімний простір у мережі Tor</p>
+          <h1 data-i18n="hero_title">Анонімний форум — вільне спілкування без слідів</h1>
+          <p data-i18n="hero_lead">
+            Сам форум працює всередині мережі <strong>Tor</strong> — без прив'язки до
+            телефону, пошти чи реальної особистості. Нижче — адреса для входу,
+            покроковий гід і пояснення, як усе влаштовано безпечно.
+          </p>
+
+          <div class="key-box">
+            <p class="key-title" data-i18n="key_label">Адреса (ключ) форуму для Tor Browser:</p>
+            <div class="field-wrap">
+              <code class="field-value key-value" id="forum-key">uawjduawji.onion</code>
+              <button type="button" class="copy-btn" data-copy-target="forum-key" aria-label="Copy">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+            <p class="key-hint" data-i18n="key_hint">
+              У звичайному браузері (Chrome, Safari, Edge) це посилання не відкриється — використовуйте <strong>Tor Browser</strong>.
+            </p>
+          </div>
+        </header>
+
+        <hr>
+
+        <main>
+          <section id="instruction">
+            <h2 data-i18n="inst_title">Як скачати, налаштувати Tor та відкрити форум</h2>
+            <p class="muted" data-i18n="inst_sub">
+              Весь процес займає 2–3 хвилини. Дотримуйтесь кроків по порядку.
+            </p>
+
+            <article class="step">
+              <h3 data-i18n="s1_title">1. Завантажте офіційний Tor Browser</h3>
+              <p data-i18n="s1_desc">
+                Перейдіть на офіційний сайт проєкту Tor і виберіть версію під свою
+                систему (Windows, macOS, Linux або Android). Встановіть браузер як
+                звичайну програму.
+              </p>
+              <p class="muted" data-i18n="s1_ios">
+                Якщо ви користуєтесь iPhone, офіційного Tor Browser для iOS немає —
+                використовуйте телефон на Android або комп'ютер.
+              </p>
+              <p>
+                <span data-i18n="s1_link_label">Посилання:</span>
+                <a
+                  href="https://www.torproject.org/download/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >https://www.torproject.org/download/</a>
+              </p>
+              <div class="note-box" data-i18n="s1_note">
+                <strong>Важливо:</strong> завантажуйте браузер лише з офіційного сайту
+                <code>torproject.org</code>. Не переходьте за рекламними оголошеннями у
+                пошуковиках — там часто маскуються підробки.
+              </div>
+              <div class="photo-box">
+                <img class="step-img" src="assets/step1.png" alt="torproject.org">
+              </div>
+            </article>
+
+            <article class="step">
+              <h3 data-i18n="s2_title">2. Запустіть браузер та натисніть «Connect»</h3>
+              <p data-i18n="s2_desc">
+                Після запуску Tor Browser з'явиться екран підключення. Натисніть кнопку
+                <strong>Connect</strong> і зачекайте кілька секунд. Якщо мережа Tor
+                заблокована провайдером і шкала зависла — відкрийте
+                <strong>Configure Connection…</strong> та увімкніть вбудовані мости
+                (<strong>Bridges → obfs4 / Snowflake</strong>).
+              </p>
+              <div class="photo-box">
+                <img class="step-img" src="assets/step2.png" alt="Connect">
+              </div>
+            </article>
+
+            <article class="step">
+              <h3 data-i18n="s3_title">3. Налаштуйте рівень безпеки (іконка щита)</h3>
+              <p data-i18n="s3_intro">
+                Щоб браузер працював стабільно й не ламав інтерфейс форуму,
+                виконайте 4 короткі дії:
+              </p>
+
+              <div class="substeps">
+                <div class="substep">
+                  <p data-i18n="s3_e1">
+                    <strong>Етап 1:</strong> натисніть на іконку щита у правому верхньому куті браузера.
+                  </p>
+                  <div class="photo-box">
+                    <img class="step-img" src="assets/step3.png" alt="Shield">
+                  </div>
+                </div>
+
+                <div class="substep">
+                  <p data-i18n="s3_e2">
+                    <strong>Етап 2:</strong> у меню, що відкрилося, натисніть кнопку
+                    <strong>Settings</strong>.
+                  </p>
+                  <div class="photo-box">
+                    <img class="step-img" src="assets/step3-2.png" alt="Settings">
+                  </div>
+                </div>
+
+                <div class="substep">
+                  <p data-i18n="s3_e3">
+                    <strong>Етап 3:</strong> у розділі <strong>Security Level</strong>
+                    натисніть <strong>Change Security Level</strong>.
+                  </p>
+                  <div class="photo-box">
+                    <img class="step-img" src="assets/step3-3.png" alt="Change Security Level">
+                  </div>
+                </div>
+
+                <div class="substep">
+                  <p data-i18n="s3_e4">
+                    <strong>Етап 4:</strong> оберіть рівень <strong>Standard</strong>
+                    або <strong>Safer</strong>.
+                  </p>
+                  <div class="note-box" data-i18n="s3_note">
+                    Режим <strong>Safest</strong> не рекомендуємо: він може блокувати
+                    частини інтерфейсу, через що сайт працюватиме некоректно.
+                  </div>
+                  <div class="photo-box">
+                    <img class="step-img" src="assets/step3-4.png" alt="Standard / Safer">
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="step">
+              <h3 data-i18n="s4_title">4. Вставте ключ (<code>.onion</code>-адресу) в адресний рядок</h3>
+              <p data-i18n="s4_desc">
+                Скопіюйте адресу форуму з верхнього блоку цієї сторінки, вставте її
+                в самий верхній адресний рядок <strong>Tor Browser</strong> (не в пошук
+                DuckDuckGo/Google) і натисніть <strong>Enter</strong>. Завантаження
+                першого разу може тривати 5–15 секунд — це нормально для мережі Tor.
+              </p>
+              <div class="photo-box">
+                <img class="step-img" src="assets/step4.png" alt="Address bar">
+              </div>
+            </article>
+          </section>
+
+          <hr>
+
+          <section id="security">
+            <h2 data-i18n="sec_title">Чому це безпечно</h2>
+            <p class="muted" data-i18n="sec_intro">
+              Майже всю технічну роботу з анонімності ми та мережа Tor беремо на себе —
+              вам не потрібно нічого складно налаштовувати, достатньо просто стежити
+              за кількома базовими звичками.
+            </p>
+
+            <h3 data-i18n="sec_h1">Як працює захист</h3>
+            <ul class="plain-list">
+              <li data-i18n="sec_p1">
+                <strong>Шифрування через Tor:</strong> трафік іде через мережу Tor,
+                тому форум не бачить вашу реальну адресу, а провайдер — що саме ви
+                відкриваєте всередині.
+              </li>
+              <li data-i18n="sec_p2">
+                <strong>Без особистих даних:</strong> для участі не потрібні
+                номер телефону, пошта чи реальне ім'я.
+              </li>
+            </ul>
+
+            <h3 data-i18n="sec_h2">Прості звички для безпеки</h3>
+            <ul class="plain-list">
+              <li data-i18n="sec_h2_1">
+                <strong>Окремий нік і пароль:</strong> придумайте новий нікнейм та
+                пароль, які не використовуєте в соцмережах.
+              </li>
+              <li data-i18n="sec_h2_2">
+                <strong>Збережіть у закладки:</strong> після першого входу додайте
+                адресу форуму в закладки Tor Browser, щоб не шукати її щоразу.
+              </li>
+              <li data-i18n="sec_h2_3">
+                <strong>Перевіряйте посилання:</strong> не завантажуйте незнайомі
+                файли й не відкривайте сторонні сайти без потреби.
+              </li>
+            </ul>
+          </section>
+
+          <hr>
+
+          <section id="contacts">
+            <h2 data-i18n="con_title">Контактна інформація</h2>
+            <p class="muted" data-i18n="con_intro">
+              Якщо не виходить підключитися або є питання по роботі форуму —
+              спокійно пишіть на пошту підтримки.
+            </p>
+
+            <div class="contact-box">
+              <p class="key-title" data-i18n="con_label">Пошта підтримки:</p>
+              <div class="field-wrap">
+                <div class="field-value">
+                  <a id="support-email" href="mailto:support@tuta.com">support@tuta.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy-target="support-email" aria-label="Copy">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <p class="muted" data-i18n="con_note">
+              Пишіть без особистої інформації — просто опишіть, на якому кроці
+              виникла проблема. Бажано використовувати анонімніші поштові сервіси,
+              наприклад <strong>Tuta</strong> або <strong>Proton</strong>, але це не
+              обов'язково.
+            </p>
+          </section>
+        </main>
+
+        <hr>
+
+        <footer class="footer">
+          <a href="#top" data-i18n="back_top">Повернутися нагору ↑</a>
+        </footer>
+      </div>
+    </div>
+
+    <div class="toast" id="copy-toast" role="status" aria-live="polite" data-i18n="toast_copied">Скопійовано</div>
+  </div>
+</body>
+</html>
